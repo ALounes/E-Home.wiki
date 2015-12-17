@@ -58,4 +58,3 @@ retrouver les dernières valeurs mesurées par les capteurs. Plusieurs
 fonctionnalités ont été implémentées comme des systèmes d’alarme, des
 systèmes de contrôle de base de données, etc. Toutes ces fonctionnalités
 vous seront présentées dans la partie adéquat de ce tutoriel.
-
