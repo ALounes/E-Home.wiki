@@ -7,7 +7,7 @@ des différents capteurs déployés.
 
 Le projet peut être divisé en 4 parties :
 
-1. Ø Environnement matériel :
+**1. Ø Environnement matériel :**
  nous nous situons à l’amont de la chaîne globale.
 Elle contient tous les capteurs disponibles (capteur de température, luminosité,
 pression, etc.), la carte ARM et le BLE (Bluetooth Low-Energy). Les capteurs,
@@ -17,14 +17,14 @@ enregistrées dans une variable globale. Par la suite, le BLE va lire dans cette
 variable globale puis émettre le résultat de la lecture vers le deuxième étage du
 projet : la Raspberry Pi.
 
-2. Ø Raspberry Pi 2 :
+**2. Ø Raspberry Pi 2 :**
  cette plateforme permet de créer un serveur pour pouvoir
 envoyer des données vers l’Internet. Elle va, via un petit module Bluetooth,
 réceptionner toutes les données envoyées par le BLE. Puis, après traitement des
 données, elle va envoyer toutes les données reçues via MQTT vers le service
 Bluemix dans le cloud.
 
-3. Ø Environnement Bluemix : 
+**3. Ø Environnement Bluemix : **
 celui-ci permet de déployer des applications dans
 le cloud sans avoir à se soucier de la mémoire, de l’espace disque, de
 l’installation du serveur et de sa configuration. Il comprend deux applications
@@ -40,7 +40,7 @@ permet de gérer Twilio et la base de données, alors que la seconde application
 permet de récupérer les données envoyées en live par les différents terminaux,
 et d’afficher les données historiques stockées par le service IoT foundation.
 
-4. Ø Interface client : 
+**4. Ø Interface client :** 
 ce dernier fournit deux possibilités pour interagir avec notre système.
 - Si l’utilisateur dispose d’une connexion Internet :
 Le lien suivant http://visualisationappmax.eu-gb.mybluemix.net/ permet de
@@ -58,3 +58,4 @@ retrouver les dernières valeurs mesurées par les capteurs. Plusieurs
 fonctionnalités ont été implémentées comme des systèmes d’alarme, des
 systèmes de contrôle de base de données, etc. Toutes ces fonctionnalités
 vous seront présentées dans la partie adéquat de ce tutoriel.
+
